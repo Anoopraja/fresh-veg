@@ -5,7 +5,7 @@ This project focuses on layout design, responsiveness, and basic UI interactions
 
 🔗 Live Demo
 
-👉 https://fresh-veg-sigma.vercel.app/
+https://www.zeroxi.site/
 
 ⚙️ Tech Stack
 HTML5
